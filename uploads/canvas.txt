@@ -1,0 +1,145 @@
+The Business Model Canvas: AfriRisk
+Key Partnerships
+Data providers: Bloomberg, JSE
+Institutional partners: Al Barid Bank
+Infrastructure: Internal backend
+architechture (Python Flask API, local data
+processing & storage)
+Regulators: Bank Al Maghrib
+Fintech/ PMS integration: Api partnerships
+Key Activities
+• Data Collection & Processing
+Aggregating and cleaning African market data
+(equities, bonds, FX, macro)
+• Risk Modeling & Analytics
+Computing volatility, correlations, stress scenarios,
+and systemic risk signals
+• AI & Factor Analysis
+Detecting regime shifts and extracting macro-
+financial drivers (PCA, factor models)
+• Platform Development
+Building and maintaining the backend (Flask API)
+and analytics dashboard
+• Portfolio Integration
+Processing client portfolios and generating risk
+diagnostics & African Risk Score
+• Client Onboarding & Support
+Deploying the solution with institutional clients and
+ensuring usability
+Value Propositions
+• Early Detection of Systemic Risk
+Identify hidden vulnerabilities, contagion,
+and regime shifts before they impact
+portfolios
+• African Market Specialization
+Risk models built specifically for African
+financial structures (not adapted from
+US/Europe tools)
+• African Risk Score (Simple &
+Actionable)
+Transform complex data into a single,
+interpretable risk indicator for fast
+decision-making
+• Portfolio-Level Intelligence
+Analyze diversification breakdown,
+correlations, and exposure across markets
+• Decision Support for Investors
+Clear insights to rebalance, hedge, and
+optimize portfolios under changing
+conditions
+Customer Relationships
+• Dedicated B2B Support
+Direct relationship with institutional
+clients
+• Pilot & Co-Development Approach
+Work closely with early partners (e.g.
+Al Barid Bank) to refine the product
+based on real use cases
+• Long-Term Subscription Model
+Ongoing engagement through annual
+SaaS contracts and continuous
+platform usage
+• Advisory & Insight Delivery
+Regular risk updates, alerts, and
+portfolio insights to support decision-
+making
+• High-Touch Relationship
+Management
+Personalized interaction with
+portfolio managers and risk teams
+Customer Segments
+-Primary (B2B – Core Market)
+• Asset management firms
+• Banks (investment & treasury desks)
+• Pension funds
+• Brokerage firms
+• Wealth managers
+-Secondary (Institutional Ecosystem)
+• Financial regulators
+• Development finance institutions
+• Economic research & strategy teams
+-Indirect (via integrations)
+Retail investors (accessed through fintech
+platforms using our API)
+Key Resources
+• Financial Data Access
+Institutional-grade datasets via Bloomberg
+• AI Risk Engine (Core IP)
+Proprietary models for volatility, correlations, PCA,
+and systemic risk detection
+• Technical Infrastructure
+Backend system (Python, Flask, data pipelines, local
+database) enabling analytics and API delivery
+• Human Capital (Team Expertise)
+Quantitative finance, AI/ML, and software
+engineering skills
+• Client Data & Portfolios
+Institutional portfolios used for analysis, validation,
+and model improvement
+Channels
+• Direct Institutional Sales
+Targeted outreach to banks, asset
+managers, and pension funds
+• Pilot Partnerships
+Initial deployment with partners like
+Al Barid Bank to validate and
+showcase the product
+• API Integrations
+Embedding the African Risk Score
+into fintech platforms and portfolio
+systems
+• Industry Events & Networks
+Presence at financial forums,
+conferences, and investor events
+• Professional Network & Referrals
+Leveraging connections within the
+financial ecosystem for client
+acquisition
+
+-- 1 of 2 --
+
+Cost Structure
+• Financial Data Costs
+Licensing access to Bloomberg
+• Technology & Infrastructure
+Backend development, data processing and platform build
+• Team & Talent
+Salaries for engineers, quantitative analysts, and developers
+• Product Development
+Continuous improvement of models, features, and dashboard
+• Sales & Client Acquisition
+Institutional outreach, demos, and partnerships
+• Compliance & Security
+Data protection, system security, and regulatory alignment
+Revenue Streams
+• SaaS Subscriptions (Core Revenue)
+Annual licenses for institutional clients (Basic, Pro, Enterprise tiers)
+• Enterprise Licensing
+Custom contracts with banks and large institutions (advanced features + full access)
+• API Monetization
+Fees from fintech platforms and systems integrating the African Risk Score
+• Pilot → Paid Conversion
+Free/low-cost pilots converted into long-term paying clients
+
+-- 2 of 2 --
+

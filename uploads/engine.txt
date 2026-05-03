@@ -1,0 +1,325 @@
+08/06/2026
+08/03/2026 	AFRICA FINTECH
+HACKATHON
+AFRICA AI
+RISK ENGINEINTELIRISK
+A F R I C A F I N T E C H H A C K A T H O N
+
+-- 1 of 18 --
+
+Outline
+1.The Problem
+6.Impact on African Financial
+Markets
+2.Market Gap
+3.The Solution 4.The System Architecture
+5.Platform Output
+
+-- 2 of 18 --
+
+Structural Risk in
+African Capital
+Markets
+High sector
+concentration
+Africa’s Markets Move Fast
+Risk Detection Doesn’t
+African capital markets are highly sensitive to
+global macroeconomic shocks and structural
+vulnerabilities. 	However, 	the 	tools 	most
+investors use today are not designed to
+detect these deeper systemic risks.
+Strong exposure
+to external
+shocks
+Investors rely on
+basic risk metrics
+
+-- 3 of 18 --
+
+Performance
+monitoring
+Basic volatility
+indicators
+Static portfolio
+allocation
+Historical return
+analysis
+Traditional Risk Tools See the Surface ,
+Not the Structure.
+Diversification
+collapse
+Cross-border
+contagion
+Structural macro
+drivers
+Market regime
+shifts
+Most investment platforms used by
+investors today focus mainly on
+traditional portfolio analytics. While they
+provide useful performance indicators,
+they remain limited in their ability to
+monitor deeper structural risks within
+financial markets.
+
+-- 4 of 18 --
+
+A Missing Layer in
+African Financial
+Infrastructure.
+Despite the growth of financial markets and
+digital investment tools in Africa, the available
+platforms remain limited in their ability to
+monitor systemic and structural risks across
+the continent. This creates a significant gap in
+the financial infrastructure needed to support
+more 	resilient 	and 	informed 	investment
+decisions.
+Potential misuse of AI by
+attackers
+AI-driven risk monitoring
+Dynamic systemic risk
+scoring
+Cross-market contagion
+analysis
+AI-driven risk monitoring
+
+-- 5 of 18 --
+
+Our Solution:
+African AI Risk Engine
+AI-powered platform designed to
+monitor systemic risk in African
+capital markets.
+Aggregates multi-market financial
+data (equities, FX, commodities,
+sovereign yields).
+Detects structural vulnerabilities
+not captured by traditional
+portfolio tools.
+Platform Concept:
+Risk Signals Identified
+Cross-market contagion
+USD liquidity shocks
+Commodity-driven market stress
+Sovereign risk transmission
+Diversification breakdown
+Risk Signals Identified:
+Outputs include a dynamic African Risk Score
+and AI-driven portfolio risk diagnostics.
+
+-- 6 of 18 --
+
+Platform Architecture
+1.Portfolio Risk Core
+2.Data Aggregation Engine
+3.Structural Correlation & Network Analysis
+4.African Factor Decomposition
+5.AI Regime Detection Engine
+6.Adaptive Continental Risk Score
+7.Africa-Specific Stress Testing
+8.AI Portfolio Intelligence Layer
+
+-- 7 of 18 --
+
+Layer 0
+Portfolio Risk
+Core
+This layer computes institutional-grade
+portfolio risk metrics and converts raw
+market returns into structured signals
+Key metrics:
+Rolling volatility estimation
+Value-at-Risk (Historical & Parametric)
+Expected Shortfall (CVaR)
+Drawdown analysis
+Risk attribution (Component VaR)
+Concentration metrics
+Role in the system:
+Provides the baseline risk quantification
+required for all structural models and AI
+analysis
+
+-- 8 of 18 --
+
+Data sources aggregated:
+African stock exchanges (CSE, JSE, NGX)
+FX markets (USD currency pairs)
+Commodity indices
+Sovereign bond yields
+Global macro indicators
+Layer 1
+Data Aggregation
+Engine
+Objective :Build a unified cross-market
+financial database
+Role in the system:
+Creates a multi-market dataset enabling
+cross-border structural analysis
+
+-- 9 of 18 --
+
+Methods used:
+Rolling correlation matrices
+Principal Component Analysis (PCA)
+Eigenvalue concentration monitoring
+Network centrality mapping
+Layer 2
+Structural Correlation
+& Network Analysis
+Objective : Detect systemic fragility and
+market contagion
+Role in the system:
+Maps the structural interconnectedness
+of African markets
+Insights generated:
+identification of contagion hubs
+measurement of systemic factor
+dominance
+detection of diversification breakdown
+
+-- 10 of 18 --
+
+Core factors identified:
+Global risk factor
+USD liquidity factor
+Commodity shock factor
+Sovereign stress factor
+Domestic concentration factor
+Layer 3
+African Factor Model
+Objective : Decompose market
+movements into structural macro
+factors
+Role in the system:
+Explains what macro forces are driving
+portfolio risk
+Methodology:
+PCA factor extraction
+rolling macro regressions
+sovereign yield modeling
+cross-market beta estimation
+
+-- 11 of 18 --
+
+Regimes detected:
+Stable growth
+Commodity expansion
+USD tightening
+Sovereign stress
+Systemic crisis
+Layer 4
+AI Regime Detection
+Engine
+Objective : Identify changing macro-
+financial regimes
+Role in the system:
+Anticipates structural market regime
+transitions
+Metho AI techniques:
+Hidden Markov Models
+Gaussian Mixture Models
+Bayesian transition smoothing
+
+-- 12 of 18 --
+
+Output:
+African Risk Score (0–100)
+Layer 5
+Adaptive Continental
+Risk Score
+Objective : Provide a unified African
+systemic risk indicator
+Role in the system:
+Transforms complex structural signals
+into a single interpretable continental risk
+metric
+Inputs:
+market volatility
+systemic correlation concentration
+USD liquidity pressure
+commodity shocks
+sovereign spread spikes
+
+-- 13 of 18 --
+
+Scenario Types:
+1. Market-Driven Scenarios
+Simulate macroeconomic shocks affecting
+the portfolio:
+Interest rate changes
+Currency depreciation
+Commodity price shocks
+Equity market downturns
+2. Historical Scenarios
+Recreate past financial crises to evaluate
+how the portfolio would have performed
+Layer 6
+Africa-Specific Stress
+Testing Objective : Simulate macro shocks
+specific to African economies
+Portfolio Reaction
+Analyze how the portfolio behaves under
+each scenario and identify necessary
+allocation adjustments.
+Possible adjustments:
+Rebalance asset allocation
+Reduce exposure to vulnerable
+sectors
+Increase diversification
+Key Risk Metrics
+Value at Risk (VaR)
+Expected Shortfall (CVaR)
+Maximum Drawdown
+Portfolio Return
+
+-- 14 of 18 --
+
+Outputs generated:
+regime probability analysis
+diversification health assessment
+contagion diagnostics
+portfolio risk recommendations
+Layer 7
+AI Portfolio Intelligence
+Layer
+Objective : Deliver explainable AI risk
+diagnostics.
+Role in the system:
+Transforms quantitative analysis into
+actionable investment intelligence.
+
+-- 15 of 18 --
+
+Platform Output:
+The platform converts complex
+market data into clear, AI-driven risk
+intelligence for investors.
+African Risk Score (0–100)
+Diversification health monitoring
+Contagion diagnostics
+Regime probability analysis
+Portfolio risk recommendations
+Outputs include a dynamic African Risk Score
+and AI-driven portfolio risk diagnostics.
+The system generates:
+
+-- 16 of 18 --
+
+Impact on
+African Financial
+Markets
+Democratizing institutional-grade risk analytics
+Strengthening portfolio resilience
+Enabling early detection of systemic risk
+Supporting smarter capital allocation
+Contributing to the modernization of African financial
+infrastructure
+
+-- 17 of 18 --
+
+Thank You
+
+-- 18 of 18 --
+

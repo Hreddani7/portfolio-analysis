@@ -1,0 +1,311 @@
+/* ============================================================
+   AFRISK — Colors & Type Foundations
+   African Risk Intelligence Platform
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&family=Geist+Mono:wght@400;500;600&display=swap');
+
+:root {
+  /* ----------------------------------------------------------
+     COLOR — CORE PALETTE
+     A restrained institutional palette. Navy is the voice,
+     Signal Amber is the accent, neutrals carry the weight.
+     ---------------------------------------------------------- */
+
+  /* Navy — primary brand, used for text, surfaces, headers */
+  --navy-950: #0A1628;   /* deepest — full-bleed backgrounds */
+  --navy-900: #0F1E36;   /* primary brand color */
+  --navy-800: #15294A;
+  --navy-700: #1E3A66;
+  --navy-600: #2B4F87;
+  --navy-500: #3D6BAD;
+  --navy-400: #6B8FC4;
+  --navy-300: #9DB5D6;
+  --navy-200: #C8D6E8;
+  --navy-100: #E6EDF5;
+  --navy-50:  #F4F7FB;
+
+  /* Signal Amber — the accent. Used SPARINGLY for risk indicators,
+     CTAs, and active states. Never decorative. */
+  --signal-700: #8A4A0A;
+  --signal-600: #B8650F;
+  --signal-500: #E07F1A;   /* primary accent */
+  --signal-400: #F09A3D;
+  --signal-300: #F7B868;
+  --signal-200: #FBD9A8;
+  --signal-100: #FDEBD1;
+  --signal-50:  #FEF6E9;
+
+  /* Neutrals — paper, ink, dividers */
+  --paper:      #FBFAF7;   /* off-white background, warm */
+  --paper-alt:  #F5F3EE;   /* card surface */
+  --ink:        #0A1628;   /* same as navy-950 */
+  --ink-2:      #2A3548;   /* secondary text */
+  --ink-3:      #5A6478;   /* tertiary text */
+  --ink-4:      #8B93A3;   /* muted, captions */
+  --ink-5:      #B8BDC8;   /* disabled */
+  --rule:       #E5E2DA;   /* dividers, borders */
+  --rule-strong:#C9C5BA;
+
+  /* Risk semantic — used in data viz, risk scores */
+  --risk-low:    #2D7A4F;   /* forest green */
+  --risk-low-bg: #E8F1EC;
+  --risk-mod:    #C2901A;   /* amber */
+  --risk-mod-bg: #F8EFD7;
+  --risk-high:   #B83838;   /* terracotta red */
+  --risk-high-bg:#F3E0DD;
+  --risk-crit:   #7A1F1F;   /* deep oxblood */
+  --risk-crit-bg:#EBD3D0;
+
+  /* Data viz palette — cool, restrained, distinguishable */
+  --viz-1: #0F1E36;  /* navy */
+  --viz-2: #2B4F87;
+  --viz-3: #5A8AB8;
+  --viz-4: #E07F1A;  /* signal */
+  --viz-5: #2D7A4F;
+  --viz-6: #7A1F1F;
+  --viz-7: #8B93A3;
+
+  /* ----------------------------------------------------------
+     SEMANTIC COLOR TOKENS
+     ---------------------------------------------------------- */
+  --bg:           var(--paper);
+  --bg-alt:       var(--paper-alt);
+  --bg-inverse:   var(--navy-950);
+  --surface:      #FFFFFF;
+  --surface-alt:  var(--paper-alt);
+
+  --fg:           var(--ink);
+  --fg-2:         var(--ink-2);
+  --fg-3:         var(--ink-3);
+  --fg-muted:     var(--ink-4);
+  --fg-disabled:  var(--ink-5);
+  --fg-inverse:   var(--paper);
+
+  --border:       var(--rule);
+  --border-strong:var(--rule-strong);
+
+  --accent:       var(--signal-500);
+  --accent-hover: var(--signal-600);
+  --accent-fg:    #FFFFFF;
+
+  --link:         var(--navy-700);
+  --link-hover:   var(--navy-900);
+
+  /* ----------------------------------------------------------
+     TYPE — FAMILIES
+     Newsreader (serif) for editorial weight on headlines and quotes.
+     Geist (sans) for UI, body, dense data.
+     Geist Mono for tabular numerics, codes, identifiers.
+     ---------------------------------------------------------- */
+  --font-serif:   "Newsreader", "Charter", "Iowan Old Style", Georgia, serif;
+  --font-sans:    "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  --font-mono:    "Geist Mono", "SF Mono", "JetBrains Mono", Menlo, Consolas, monospace;
+
+  /* Size scale — modular, calibrated for institutional density */
+  --fs-xs:   11px;
+  --fs-sm:   13px;
+  --fs-base: 15px;
+  --fs-md:   17px;
+  --fs-lg:   20px;
+  --fs-xl:   24px;
+  --fs-2xl:  32px;
+  --fs-3xl:  44px;
+  --fs-4xl:  60px;
+  --fs-5xl:  80px;
+
+  /* Line heights */
+  --lh-tight:   1.1;
+  --lh-snug:    1.25;
+  --lh-normal:  1.45;
+  --lh-relaxed: 1.6;
+
+  /* Tracking */
+  --tr-tight:   -0.02em;
+  --tr-snug:    -0.01em;
+  --tr-normal:  0;
+  --tr-wide:    0.04em;
+  --tr-eyebrow: 0.12em;   /* uppercase eyebrows */
+
+  /* ----------------------------------------------------------
+     SPACING — 4px base
+     ---------------------------------------------------------- */
+  --sp-1:  4px;
+  --sp-2:  8px;
+  --sp-3:  12px;
+  --sp-4:  16px;
+  --sp-5:  20px;
+  --sp-6:  24px;
+  --sp-8:  32px;
+  --sp-10: 40px;
+  --sp-12: 48px;
+  --sp-16: 64px;
+  --sp-20: 80px;
+  --sp-24: 96px;
+
+  /* ----------------------------------------------------------
+     RADII — minimal. Institutional brands stay sharp.
+     ---------------------------------------------------------- */
+  --r-none: 0;
+  --r-sm:   2px;
+  --r-md:   4px;
+  --r-lg:   6px;
+  --r-pill: 999px;
+
+  /* ----------------------------------------------------------
+     SHADOWS — restrained, never glowy
+     ---------------------------------------------------------- */
+  --shadow-xs:  0 1px 2px rgba(10, 22, 40, 0.04);
+  --shadow-sm:  0 1px 3px rgba(10, 22, 40, 0.06), 0 1px 2px rgba(10, 22, 40, 0.04);
+  --shadow-md:  0 4px 12px rgba(10, 22, 40, 0.06), 0 2px 4px rgba(10, 22, 40, 0.04);
+  --shadow-lg:  0 12px 32px rgba(10, 22, 40, 0.08), 0 4px 8px rgba(10, 22, 40, 0.04);
+  --shadow-inset: inset 0 1px 0 rgba(255, 255, 255, 0.04);
+
+  /* Motion */
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+  --ease-emphasis: cubic-bezier(0.3, 0, 0, 1);
+  --dur-fast:   120ms;
+  --dur-normal: 200ms;
+  --dur-slow:   320ms;
+}
+
+/* ============================================================
+   SEMANTIC TYPE STYLES
+   Use these classes (or @extend in your own CSS) on real elements.
+   ============================================================ */
+
+.afrisk-eyebrow {
+  font-family: var(--font-sans);
+  font-size: var(--fs-xs);
+  font-weight: 500;
+  letter-spacing: var(--tr-eyebrow);
+  text-transform: uppercase;
+  color: var(--fg-3);
+}
+
+.afrisk-display {
+  font-family: var(--font-serif);
+  font-size: var(--fs-5xl);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--tr-tight);
+  font-weight: 500;
+  color: var(--fg);
+}
+
+.afrisk-h1 {
+  font-family: var(--font-serif);
+  font-size: var(--fs-4xl);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--tr-tight);
+  font-weight: 500;
+  color: var(--fg);
+}
+
+.afrisk-h2 {
+  font-family: var(--font-serif);
+  font-size: var(--fs-3xl);
+  line-height: var(--lh-snug);
+  letter-spacing: var(--tr-snug);
+  font-weight: 500;
+  color: var(--fg);
+}
+
+.afrisk-h3 {
+  font-family: var(--font-sans);
+  font-size: var(--fs-2xl);
+  line-height: var(--lh-snug);
+  letter-spacing: var(--tr-snug);
+  font-weight: 600;
+  color: var(--fg);
+}
+
+.afrisk-h4 {
+  font-family: var(--font-sans);
+  font-size: var(--fs-xl);
+  line-height: var(--lh-snug);
+  font-weight: 600;
+  color: var(--fg);
+}
+
+.afrisk-h5 {
+  font-family: var(--font-sans);
+  font-size: var(--fs-lg);
+  line-height: var(--lh-snug);
+  font-weight: 600;
+  color: var(--fg);
+}
+
+.afrisk-lede {
+  font-family: var(--font-serif);
+  font-size: var(--fs-lg);
+  line-height: var(--lh-relaxed);
+  font-weight: 400;
+  color: var(--fg-2);
+  font-style: italic;
+}
+
+.afrisk-body {
+  font-family: var(--font-sans);
+  font-size: var(--fs-base);
+  line-height: var(--lh-relaxed);
+  font-weight: 400;
+  color: var(--fg-2);
+}
+
+.afrisk-body-sm {
+  font-family: var(--font-sans);
+  font-size: var(--fs-sm);
+  line-height: var(--lh-normal);
+  font-weight: 400;
+  color: var(--fg-2);
+}
+
+.afrisk-caption {
+  font-family: var(--font-sans);
+  font-size: var(--fs-xs);
+  line-height: var(--lh-normal);
+  font-weight: 400;
+  color: var(--fg-3);
+}
+
+.afrisk-mono {
+  font-family: var(--font-mono);
+  font-size: var(--fs-sm);
+  font-weight: 400;
+  font-feature-settings: "tnum", "zero";
+  color: var(--fg);
+}
+
+.afrisk-tabular {
+  font-family: var(--font-sans);
+  font-feature-settings: "tnum", "zero";
+}
+
+.afrisk-quote {
+  font-family: var(--font-serif);
+  font-size: var(--fs-2xl);
+  line-height: var(--lh-snug);
+  letter-spacing: var(--tr-snug);
+  font-weight: 400;
+  font-style: italic;
+  color: var(--fg);
+}
+
+/* ============================================================
+   BASE RESETS — opt in by adding .afrisk-base to <body>
+   ============================================================ */
+.afrisk-base {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-sans);
+  font-size: var(--fs-base);
+  line-height: var(--lh-relaxed);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+.afrisk-base ::selection {
+  background: var(--signal-200);
+  color: var(--ink);
+}

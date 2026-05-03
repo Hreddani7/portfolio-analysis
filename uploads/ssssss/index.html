@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AFRISK | African Risk Intelligence Platform</title>
+  <meta
+    name="description"
+    content="AFRISK helps African institutional investors detect systemic risk, contagion, and regime shifts before drawdowns."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="grid-glow" aria-hidden="true"></div>
+  <div class="scroll-progress" aria-hidden="true"><span id="scroll-progress-bar"></span></div>
+
+  <header class="site-header section-wrap">
+    <a class="brand" href="#top">
+      <span class="brand-dot"></span>
+      <span>AFRISK</span>
+    </a>
+
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav id="main-nav" class="main-nav">
+      <a href="#about">Engine</a>
+      <a href="#target-users">Who It's For</a>
+      <a href="#how-it-works">How It Works</a>
+      <a href="#live-demo">Live Demo</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+      <a class="nav-cta" href="#cta">Book Demo</a>
+    </nav>
+  </header>
+
+  <main id="top" class="section-wrap">
+    <section class="hero reveal">
+      <div class="hero-copy">
+        <p class="eyebrow">AI RISK INTELLIGENCE FOR AFRICAN INSTITUTIONS</p>
+        <h1>Detect Systemic Risk Before It Hits Portfolio Performance</h1>
+        <p>
+          AFRISK turns cross-market complexity into actionable intelligence. Built for African markets—navigate regulatory volatility, data gaps, and contagion patterns that global models miss. Get early warning on diversification collapse and regime shifts with regime probabilities across 1, 5, and 21-day horizons.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary magnetic" href="#cta" id="cta-burst">Request Demo</a>
+          <a class="btn btn-secondary magnetic" href="#live-demo">Try Live Demo</a>
+        </div>
+
+        <div class="hero-metrics">
+          <div class="tilt-card"><strong data-counter="67">67</strong><span>Current Risk Score</span></div>
+          <div class="tilt-card"><strong data-counter="13">13</strong><span>Cross-Market Nodes</span></div>
+          <div class="tilt-card"><strong data-counter="58">58</strong><span>Regime Probabilities</span></div>
+        </div>
+      </div>
+
+      <div class="hero-brief tilt-card">
+        <h3>Platform Objective</h3>
+        <p>
+          AFRISK was built to close a structural gap in African financial infrastructure. Powered by the 8-layer InteliRisk Engine, it gives institutional investors a forward-looking, interpretable risk system that detects what global models miss.
+        </p>
+        <ul>
+          <li><strong>Systemic Risk Detection:</strong> Diversification collapse & contagion before losses accelerate.</li>
+          <li><strong>Probabilistic Forecasts:</strong> Regime probabilities across 1, 5, 21-day horizons—not point estimates.</li>
+          <li><strong>Complex → Simple:</strong> Turn 50+ quant signals into one composite score + clear action posture.</li>
+        </ul>
+        <div class="hero-brief-badge">
+          <span>Current Regime Signal</span>
+          <strong>USD Tightening — Elevated Caution</strong>
+        </div>
+      </div>
+    </section>
+
+    <section id="target-users" class="partners reveal">
+      <h2>Target Users</h2>
+      <div class="target-grid">
+        <article class="target-card">
+          <h3>Asset Management Firms</h3>
+          <p>Portfolio-level systemic monitoring and allocation risk diagnostics. Stress-test across African contagion scenarios and detect diversification collapse before it happens.</p>
+        </article>
+        <article class="target-card">
+          <h3>Banks</h3>
+          <p>Treasury, ALM, and cross-asset exposure stress visibility. Monitor FX, commodity, and sovereign shocks in real-time.</p>
+        </article>
+        <article class="target-card">
+          <h3>Pension Funds</h3>
+          <p>Regime-aware protection of long-horizon portfolios. Track regime transitions with 1/5/21-day forecasts for ALM rebalancing triggers.</p>
+        </article>
+        <article class="target-card">
+          <h3>Brokerage & Trading Desks</h3>
+          <p>Fast warning signals for volatility and liquidity shocks. Watch for currency & commodity contagion spillovers in real-time.</p>
+        </article>
+        <article class="target-card">
+          <h3>Institutional Risk Teams</h3>
+          <p>Explainable risk drivers for committee and governance workflows. Understand WHY the score moved—not just the number.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="section reveal about-section">
+      <h2>The 8-Layer InteliRisk Engine</h2>
+      <p class="about-objective">
+        AFRISK's proprietary 8-layer architecture detects systemic vulnerabilities, cross-market contagion, and macro regime shifts that global models miss. Each layer refines the previous one, turning 50+ quantitative signals into one actionable portfolio decision.
+      </p>
+      <div id="layers" class="layer-stack">
+        <details class="layer-card" open>
+          <summary>
+            <span>Layer 1 — Risk Core</span>
+            <small>How volatile is each stock?</small>
+          </summary>
+          <p>
+            <strong>Basel III-compliant foundation metrics.</strong> We compute 21-day, 63-day, and 126-day realized volatility, forecast forward with HAR-RV, and measure tail risk with Extreme Value Theory. Historical and parametric VaR at 95% & 99% confidence, plus Expected Shortfall (CVaR). African markets show fat tails, so VaR is corrected using Cornish-Fisher and Generalized Pareto Distribution. Output: each stock's contribution to total portfolio risk. <em>Detects when African markets shift from normal to stressed volatility regimes.</em>
+          </p>
+        </details>
+
+        <details class="layer-card">
+          <summary>
+            <span>Layer 2 — Structural Analysis</span>
+            <small>Which stocks move together?</small>
+          </summary>
+          <p>
+            <strong>See which companies are the "kingpins."</strong> A correlation network reveals clusters while PCA identifies dominant risk drivers. If a few names explain most variance, concentration risk is made explicit immediately. Understand portfolio fragility: if the kingpin falls, does the whole portfolio shake?
+          </p>
+        </details>
+
+        <details class="layer-card">
+          <summary>
+            <span>Layer 3 — African Factor Model</span>
+            <small>What macro forces are driving risk?</small>
+          </summary>
+          <p>
+            <strong>Macro forces that move African returns—tracked real-time.</strong> AFRISK tracks six factors unique to African market dynamics: Global contagion (markets linked to US, EUR), USD pressure (currency stress on local assets), Commodity shock (oil, metals), Sovereign stress (local government debt/ratings), Domestic momentum (local sentiment & technicals), and Herding behavior (when institutions rush for the exits). Each factor is scored with z-values to quantify deviations from normal.
+          </p>
+        </details>
+
+        <details class="layer-card">
+          <summary>
+            <span>Layer 4 — Portfolio Regime Classification</span>
+            <small>Which market state are we in now?</small>
+          </summary>
+          <p>
+            A Hidden Markov Model trained on 30+ features detects one of five regimes: Stable Growth, Commodity Expansion, USD Tightening, Sovereign Stress, or Systemic Crisis. Provides transition probabilities over 1, 5, and 21 days so you can plan ahead.
+          </p>
+        </details>
+
+        <details class="layer-card">
+          <summary>
+            <span>Layer 5 — Tail Risk & Extreme Value Analysis</span>
+            <small>What happens in the worst 1% of outcomes?</small>
+          </summary>
+          <p>
+            Beyond VaR and CVaR, we apply Peaks-Over-Threshold modeling to quantify extreme portfolio losses. Critical for African portfolios prone to sudden contagion events and crisis-mode regime transitions.
+          </p>
+        </details>
+
+        <details class="layer-card">
+          <summary>
+            <span>Layer 6 — Causal Shock Propagation</span>
+            <small>How do shocks ripple through your portfolio?</small>
+          </summary>
+          <p>
+            Historical crisis scenarios (COVID crash, 2022 inflation shock, commodity collapses, sovereign defaults) are run directly on your portfolio exposures to quantify expected impact. Network-based shock mapping shows contagion paths: equity → bonds → FX → macro.
+          </p>
+        </details>
+
+        <details class="layer-card">
+          <summary>
+            <span>Layer 7 — Predictive Risk Scoring</span>
+            <small>What is the total portfolio risk level?</small>
+          </summary>
+          <p>
+            Signals from all six layers are aggregated into a 0 to 100 composite score, adjusted for current regime context. A single decision-grade risk indicator that tells you: rebalance, reduce, hold, or increase.
+          </p>
+        </details>
+
+        <details class="layer-card">
+          <summary>
+            <span>Layer 8 — Cross-Market Contagion Mapping & Intelligence Reports</span>
+            <small>What should we do next?</small>
+          </summary>
+          <p>
+            AI generates a narrative risk report with alerts and recommended posture: defensive, cautious, balanced, or opportunistic. Visualize contagion paths across equities, bonds, FX, and macro channels. If AI is unavailable, a rule-based engine generates the same output from computed data. <em>Understand WHY risk is rising—not just the number.</em>
+          </p>
+        </details>
+      </div>
+    </section>
+
+    <section id="benefits" class="section reveal">
+      <h2>Why teams choose AFRISK</h2>
+      <div class="benefit-grid">
+        <article class="tilt-card">
+          <h3>Detect Systemic Risk</h3>
+          <p>Find diversification collapse and contagion before drawdowns accelerate.</p>
+        </article>
+        <article class="tilt-card">
+          <h3>Regime Probabilities</h3>
+          <p>Not point estimates. Track regime transitions with 1, 5, 21-day probabilities.</p>
+        </article>
+        <article class="tilt-card">
+          <h3>Complex → Simple</h3>
+          <p>Turn 50+ quant signals into ONE composite score and clear action posture.</p>
+        </article>
+        <article class="tilt-card">
+          <h3>African Context</h3>
+          <p>Models built for regulatory volatility, data gaps, and contagion patterns global models miss.</p>
+        </article>
+        <article class="tilt-card">
+          <h3>Explainable Decisions</h3>
+          <p>Understand WHY risk moved. Not just the number—the driver. Factor decomposition + AI narratives.</p>
+        </article>
+        <article class="tilt-card">
+          <h3>Institutional-Ready</h3>
+          <p>API integration, webhooks, real-time alerts. Plug into Calypso, RiskMetrics, Murex or build custom workflows.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="how-it-works" class="section reveal">
+      <h2>How it works in 3 steps</h2>
+      <div class="steps-grid">
+        <article class="tilt-card">
+          <span>01</span>
+          <h3>Connect exposures</h3>
+          <p>Upload CSV or API feed. 5 minutes to connect African equities, sovereign debt, FX, and commodities.</p>
+        </article>
+        <article class="tilt-card">
+          <span>02</span>
+          <h3>Run 8-layer engine</h3>
+          <p>InteliRisk processes volatility, correlations, macro factors, regimes, and contagion in &lt;30 seconds.</p>
+        </article>
+        <article class="tilt-card">
+          <span>03</span>
+          <h3>Act on intelligence</h3>
+          <p>Rebalance, hedge, or hold with AI-driven narratives, regime forecasts, and stress-test results.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="live-demo" class="section reveal">
+      <div class="live-head">
+        <h2>Live Risk Sandbox</h2>
+        <p>See how a 5% USD tightening, commodity shock, or sovereign event ripples through your African portfolio in real-time. No backtesting delays—live calculations. Adjust commodity shock, sovereign stress, FX liquidity—watch projected VaR, regime shift, and contagion paths instantly update.</p>
+      </div>
+      <div class="live-grid">
+        <div class="live-controls tilt-card">
+          <label>
+            Commodity Shock
+            <input id="sim-commodity" type="range" min="0" max="100" value="57" />
+          </label>
+          <label>
+            Sovereign Stress
+            <input id="sim-sovereign" type="range" min="0" max="100" value="34" />
+          </label>
+          <label>
+            FX Liquidity Pressure
+            <input id="sim-fx" type="range" min="0" max="100" value="37" />
+          </label>
+          <div class="slider-values">
+            <span>Commodity: <strong id="v-commodity">57</strong></span>
+            <span>Sovereign: <strong id="v-sovereign">34</strong></span>
+            <span>FX: <strong id="v-fx">37</strong></span>
+          </div>
+        </div>
+
+        <div class="live-output tilt-card">
+          <div class="risk-circle" id="risk-circle">
+            <span id="sim-score">67</span>
+            <small>/100</small>
+          </div>
+          <p id="sim-regime">Cautious / USD Tightening</p>
+          <div class="output-metrics">
+            <article><span>Projected VaR</span><strong id="sim-var">-2.11%</strong></article>
+            <article><span>Projected CVaR</span><strong id="sim-cvar">-2.74%</strong></article>
+            <article><span>Drawdown Risk</span><strong id="sim-dd">-50.1%</strong></article>
+          </div>
+          <canvas id="sim-chart" width="560" height="160" aria-label="Simulated risk trend"></canvas>
+        </div>
+      </div>
+    </section>
+
+    <section id="pricing" class="section reveal">
+      <div class="pricing-head-solo">
+        <h2>Institutional Access</h2>
+        <p>One plan. Full platform. Built for African institutional investors.</p>
+      </div>
+
+      <div class="pricing-solo">
+        <article class="price-card-solo tilt-card">
+          <div class="price-solo-top">
+            <p class="tag">Full Platform Access</p>
+            <h3>Institutional</h3>
+            <p class="price-solo-amount">15,000 <span>DH/mo</span></p>
+            <p class="tier-desc">For asset managers, banks, pension funds, and trading desks operating in African markets</p>
+          </div>
+          <div class="price-solo-features">
+            <div class="feature-col">
+              <h4>Risk Engine</h4>
+              <ul>
+                <li>Full 8-layer InteliRisk Engine</li>
+                <li>Daily risk dashboard + real-time alerts</li>
+                <li>Regime + contagion analytics</li>
+                <li>African Factor Model signals</li>
+              </ul>
+            </div>
+            <div class="feature-col">
+              <h4>Intelligence</h4>
+              <ul>
+                <li>AI intelligence reports (daily/weekly)</li>
+                <li>Stress-test scenarios</li>
+                <li>Contagion path visualization</li>
+                <li>Explainable risk drivers</li>
+              </ul>
+            </div>
+            <div class="feature-col">
+              <h4>Integration</h4>
+              <ul>
+                <li>REST API + webhooks</li>
+                <li>CSV / Bloomberg / IBKR feeds</li>
+                <li>Custom data pipelines</li>
+                <li>Dedicated onboarding specialist</li>
+              </ul>
+            </div>
+          </div>
+          <a href="#cta" class="btn btn-primary magnetic">Request Institutional Demo</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="testimonials" class="section reveal">
+      <h2>Loved by risk teams worldwide</h2>
+      <div class="testimonial-shell">
+        <article class="testimonial active">
+          <p>"AFRISK helped us detect concentration fragility before a major regional selloff."</p>
+          <h3>Head of Risk, Pan-African Asset Manager</h3>
+        </article>
+        <article class="testimonial">
+          <p>"The AI intelligence reports gave our committee immediate clarity on what to hedge first."</p>
+          <h3>Portfolio Manager, Institutional Bank</h3>
+        </article>
+        <article class="testimonial">
+          <p>"This is the first platform that explains African market stress in a decision-ready way."</p>
+          <h3>Chief Investment Officer, Pension Fund</h3>
+        </article>
+      </div>
+      <div class="dots" aria-label="Testimonial navigation">
+        <button class="dot active" data-index="0" type="button"></button>
+        <button class="dot" data-index="1" type="button"></button>
+        <button class="dot" data-index="2" type="button"></button>
+      </div>
+    </section>
+
+    <section id="faq" class="section reveal">
+      <h2>Frequently Asked Questions</h2>
+      <div class="faq-list">
+        <article class="faq-item">
+          <button class="faq-question" type="button">How quickly can we onboard a portfolio?</button>
+          <div class="faq-answer"><p>Upload CSV/API feed in 5 minutes. Risk engine computes full 8-layer analysis in &lt;30 seconds. Live dashboard in 1 hour.</p></div>
+        </article>
+        <article class="faq-item">
+          <button class="faq-question" type="button">What data sources do you support?</button>
+          <div class="faq-answer"><p>Bloomberg, IBKR, CSV uploads. Direct integrations with SA/Egypt/Nigeria bourses. Real-time macro data feeds (USD, commodities, sovereign spreads).</p></div>
+        </article>
+        <article class="faq-item">
+          <button class="faq-question" type="button">Can AFRISK integrate into our existing risk/trading system?</button>
+          <div class="faq-answer"><p>Yes — REST API + webhooks for real-time alerts. Plug into your RiskMetrics/Calypso/Murex setup or build custom workflows.</p></div>
+        </article>
+        <article class="faq-item">
+          <button class="faq-question" type="button">Is this African-market-specific, or can we use it globally?</button>
+          <div class="faq-answer"><p>Built for African markets but works on any equity/FI portfolio. The African Factor Model (Layer 3) captures contagion patterns you won't find in global models.</p></div>
+        </article>
+        <article class="faq-item">
+          <button class="faq-question" type="button">Who is this platform built for?</button>
+          <div class="faq-answer"><p>Institutional investors across Africa, including asset managers, banks, and pension funds. If you manage money in JSE, NGX, EGX, or emerging African venues, AFRISK is built for you.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="cta" class="section contact reveal">
+      <div class="contact-bg-text" aria-hidden="true">CONTACT</div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <p class="eyebrow">Contact</p>
+          <h2>Get in touch</h2>
+          <p class="contact-subtitle">Have questions or ready to see your real risk surface? Book a tailored walkthrough for your portfolio team.</p>
+
+          <div class="contact-cards">
+            <a class="contact-card" href="mailto:contact@afrisk.ai">
+              <span class="contact-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              </span>
+              <div>
+                <strong>Email us</strong>
+                <span>contact@afrisk.ai</span>
+              </div>
+              <span class="contact-arrow">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+              </span>
+            </a>
+            <a class="contact-card" href="tel:+212000000000">
+              <span class="contact-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </span>
+              <div>
+                <strong>Call us</strong>
+                <span>+212 543851187</span>
+              </div>
+              <span class="contact-arrow">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+              </span>
+            </a>
+            <a class="contact-card" href="#">
+              <span class="contact-icon">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              </span>
+              <div>
+                <strong>Our location</strong>
+                <span>Casablanca, Morocco</span>
+              </div>
+              <span class="contact-arrow">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+              </span>
+            </a>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contact-form" onsubmit="return false;">
+          <input type="text" name="name" placeholder="Name" required autocomplete="name" />
+          <input type="email" name="email" placeholder="Email" required autocomplete="email" />
+          <textarea name="message" placeholder="Message" rows="5" required></textarea>
+          <button type="submit" class="btn btn-primary magnetic">Submit</button>
+        </form>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div>
+        <h3>AFRISK</h3>
+        <p>AI-powered systemic risk intelligence for African institutional investors.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#target-users">Target Users</a>
+        <a href="#layers">Layers</a>
+        <a href="#live-demo">Live Demo</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+        <a href="#cta">Contact</a>
+      </div>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

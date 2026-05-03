@@ -1,0 +1,771 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AFRISK — African Risk Intelligence Platform</title>
+  <meta name="description" content="AFRISK aggregates sovereign, structural, and macro indicators across African markets and turns them into decision-grade risk scores for institutional investors." />
+  <link rel="icon" href="assets/logos/favicon.svg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true"><span id="scroll-progress-bar"></span></div>
+
+  <!-- Top status bar -->
+  <!-- Status bar removed per spec -->
+  <div class="statusbar" hidden></div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top">
+        <img class="brand-mark" src="assets/logos/mark.svg" alt="" />
+        <span class="brand-word">AFRISK</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="main-nav" class="main-nav">
+        <a href="#engine">Platform</a>
+        <a href="#coverage">Coverage</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">Research</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="nav-link" href="#cta">Sign in</a>
+        <a class="btn btn-primary" href="#cta">Request access</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="wrap hero-grid reveal">
+        <div class="hero-copy">
+          <span class="eyebrow">African Risk Intelligence · Issue 04 · 2026</span>
+          <h1>The risk dataset for serious capital across <em>African markets.</em></h1>
+          <p class="hero-lede">AFRISK delivers continuous portfolio risk monitoring across African capital markets — currently live on the Casablanca Stock Exchange (CSE), with JSE, NGX, EGX, and BRVM coverage in deployment. We combine quantitative risk models with an integrated LLM that generates dynamic daily and weekly portfolio briefings, calibrated to live market data and global news flow.</p>
+          <div class="hero-actions">
+            <a class="btn btn-accent btn-arrow" href="#cta">Request a demo</a>
+            <a class="btn btn-ghost" href="#engine">Read the methodology</a>
+          </div>
+          <div class="hero-stats">
+            <div class="hero-stat">
+              <div class="stat-num"><span data-counter="8">8</span></div>
+              <div class="stat-label">Risk-engine layers</div>
+            </div>
+            <div class="hero-stat">
+              <div class="stat-num"><span data-counter="50">50</span><small>+</small></div>
+              <div class="stat-label">Quantitative signals</div>
+            </div>
+            <div class="hero-stat">
+              <div class="stat-num"><span data-counter="15">15</span><small>min</small></div>
+              <div class="stat-label">Refresh cadence</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero card -->
+        <aside class="hero-card" aria-label="Sample risk briefing">
+          <div class="hero-card-head">
+            <div>
+              <div class="hc-title">Portfolio Risk Briefing — CSE</div>
+              <div class="hc-sub">Casablanca · Updated 14:32 GMT · Issue 1,847</div>
+            </div>
+            <span class="hc-pill">Outlook · Negative</span>
+          </div>
+          <div class="gauge-row">
+            <div class="gauge" id="hero-gauge">
+              <div class="gauge-label">
+                <div class="gauge-num">67</div>
+                <div class="gauge-of">/ 100</div>
+              </div>
+            </div>
+            <div class="gauge-meta">
+              <span class="gm-key">Composite</span>
+              <span class="gm-val">Elevated</span>
+              <span class="gm-tag">USD Tightening · 58% probability</span>
+            </div>
+          </div>
+          <div class="hc-grid">
+            <div class="hc-cell"><div class="k">VaR 5%</div><div class="v neg">−2.11%</div></div>
+            <div class="hc-cell"><div class="k">CVaR 5%</div><div class="v neg">−2.74%</div></div>
+            <div class="hc-cell"><div class="k">Max DD</div><div class="v neg">−50.1%</div></div>
+          </div>
+          <div class="hc-spark">
+            <div class="spark-meta"><span>Composite · 24M</span><span>−14 bps · 30d</span></div>
+            <svg id="hero-spark" viewBox="0 0 320 36" preserveAspectRatio="none" aria-hidden="true">
+              <path d="" fill="none" stroke="#0F1E36" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" id="hero-spark-path"></path>
+              <path d="" fill="rgba(15,30,54,0.06)" stroke="none" id="hero-spark-fill"></path>
+            </svg>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Logo strip removed per spec -->
+
+    <!-- Audience -->
+    <section class="audience" id="audience">
+      <div class="wrap section">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">Audience</span>
+            <h2 style="margin-top: 14px;">Built for the desks that allocate capital across African markets.</h2>
+          </div>
+          <p class="lede">From asset managers to sovereign treasury, AFRISK delivers institutional-grade risk intelligence calibrated to your mandate — not retail dashboards repackaged.</p>
+        </div>
+        <div class="audience-grid reveal">
+          <article class="aud-card">
+            <div class="num">— 01</div>
+            <h3>Asset managers</h3>
+            <p>Portfolio-level systemic monitoring and allocation diagnostics. Stress-test across regional contagion before drawdowns accelerate.</p>
+          </article>
+          <article class="aud-card">
+            <div class="num">— 02</div>
+            <h3>Banks &amp; treasury</h3>
+            <p>FX, sovereign, and cross-asset exposure visibility for treasury and investment desks. Monitor liquidity stress and commodity contagion with full revision history.</p>
+          </article>
+          <article class="aud-card">
+            <div class="num">— 03</div>
+            <h3>Pension funds</h3>
+            <p>Regime-aware protection of long-horizon portfolios. 1, 5, and 21-day forecasts surface rebalancing triggers before drawdowns compound.</p>
+          </article>
+          <article class="aud-card">
+            <div class="num">— 04</div>
+            <h3>Trading desks</h3>
+            <p>Fast warning signals for volatility and liquidity shocks. Watch currency and commodity contagion spillovers in real time.</p>
+          </article>
+          <article class="aud-card">
+            <div class="num">— 05</div>
+            <h3>Risk &amp; governance</h3>
+            <p>Explainable risk drivers for committee and regulatory workflows. Understand why the score moved — not just the number.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Engine / Layers -->
+    <section class="section" id="engine">
+      <div class="wrap engine-layout reveal">
+        <aside class="engine-aside">
+          <span class="eyebrow">Methodology</span>
+          <div class="engine-num" style="margin-top: 18px;">8<span>·</span></div>
+          <p>The InteliRisk Engine is an 8-layer quantitative pipeline. Each layer transforms cleaned market data into a successively more decision-grade signal — from baseline volatility and tail-risk metrics, through structural factor decomposition and regime detection, to a single auditable composite score paired with an LLM-generated narrative briefing. Calibrated to African capital markets, deployed first on the Casablanca Stock Exchange.</p>
+          <div class="engine-tag"><b>•</b>Live build · v 4.2.1</div>
+        </aside>
+
+        <div>
+          <div style="display:flex; justify-content: space-between; align-items: baseline; margin-bottom: 8px;">
+            <h2 style="font-family: var(--font-serif); font-size: clamp(28px, 3.2vw, 40px); font-weight: 500; letter-spacing: -0.02em; line-height: 1.1; max-width: 16ch;">From 50+ raw signals to one defensible posture.</h2>
+            <span class="section-kicker">Layers · 00–07</span>
+          </div>
+          <div class="layer-list" id="layers">
+            <details class="layer-item" open>
+              <summary class="layer-summary">
+                <span class="l-num">— 00</span>
+                <span>
+                  <span class="l-title">Portfolio Risk Core</span>
+                  <span class="l-q">How do we quantify baseline portfolio risk?</span>
+                </span>
+                <span class="l-toggle">+</span>
+              </summary>
+              <div class="layer-body">
+                <strong>Institutional-grade portfolio risk quantification.</strong> Computes <em>rolling realised volatility</em> across 21, 63, and 126-day windows; <em>Value-at-Risk</em> at 95% and 99% confidence (historical, parametric, and Cornish–Fisher–corrected for non-Gaussian tails); <em>Expected Shortfall (CVaR)</em> for losses beyond the VaR threshold; <em>maximum drawdown</em> with peak-to-trough duration; <em>Component VaR</em> attribution per holding; and <em>Herfindahl concentration metrics</em> across asset, sector, and country axes.
+                <em class="callout">Provides the baseline risk quantification every higher-order layer depends on.</em>
+              </div>
+            </details>
+            <details class="layer-item">
+              <summary class="layer-summary">
+                <span class="l-num">— 01</span>
+                <span>
+                  <span class="l-title">Data Aggregation Engine</span>
+                  <span class="l-q">What data feeds the engine?</span>
+                </span>
+                <span class="l-toggle">+</span>
+              </summary>
+              <div class="layer-body">
+                <strong>Unified cross-market financial database.</strong> Ingests and time-aligns multi-asset feeds: African equity exchanges (CSE in production; JSE, NGX, EGX, BRVM in deployment), USD currency pairs and FX crosses, sovereign bond yield curves, commodity benchmarks (Brent, gold, copper, soft commodities), and global macro indicators (US 10Y, DXY, VIX, EM spreads). Daily reconciliation against source-of-truth feeds; missing-data interpolation via state-space methods; corporate-action adjustment.
+                <em class="callout">The harmonised dataset that makes cross-border structural analysis possible at all.</em>
+              </div>
+            </details>
+            <details class="layer-item">
+              <summary class="layer-summary">
+                <span class="l-num">— 02</span>
+                <span>
+                  <span class="l-title">Structural Correlation &amp; Network Analysis</span>
+                  <span class="l-q">Where is systemic fragility hiding?</span>
+                </span>
+                <span class="l-toggle">+</span>
+              </summary>
+              <div class="layer-body">
+                <strong>Detects systemic fragility before it shows up in returns.</strong> Builds rolling correlation matrices across the full asset universe; runs <em>Principal Component Analysis</em> to extract dominant variance modes; monitors <em>eigenvalue concentration</em> as a real-time fragility gauge (a single eigenvalue dominating signals diversification breakdown); and applies <em>network centrality mapping</em> to surface contagion hubs and identify which names propagate shocks fastest.
+                <em class="callout">Maps the structural interconnectedness of African markets so contagion paths are visible before they fire.</em>
+              </div>
+            </details>
+            <details class="layer-item">
+              <summary class="layer-summary">
+                <span class="l-num">— 03</span>
+                <span>
+                  <span class="l-title">African Factor Model</span>
+                  <span class="l-q">What macro forces are driving portfolio risk?</span>
+                </span>
+                <span class="l-toggle">+</span>
+              </summary>
+              <div class="layer-body">
+                <strong>Decomposes returns into the macro forces that actually drive African markets.</strong> Five proprietary factors, each estimated via PCA extraction and rolling macro regressions: a <em>Global risk factor</em> (DXY, VIX, EM credit), a <em>USD liquidity factor</em> (DXY, US rates, EM FX basis), a <em>Commodity shock factor</em> (Brent, metals, agricultural composites), a <em>Sovereign stress factor</em> (local and external yield-curve dynamics), and a <em>Domestic concentration factor</em> capturing local-market idiosyncrasy. Cross-market beta estimation per holding completes the attribution.
+                <em class="callout">Tells you not just that risk is rising — but which macro driver is doing the work.</em>
+              </div>
+            </details>
+            <details class="layer-item">
+              <summary class="layer-summary">
+                <span class="l-num">— 04</span>
+                <span>
+                  <span class="l-title">AI Regime Detection Engine</span>
+                  <span class="l-q">Which market regime are we in, and what comes next?</span>
+                </span>
+                <span class="l-toggle">+</span>
+              </summary>
+              <div class="layer-body">
+                <strong>Hidden Markov Model for unsupervised regime classification.</strong> Trained on a multivariate feature panel — returns, volatility, factor loadings, sovereign spreads, FX vol, and commodity composites — the HMM identifies five latent macro-financial regimes: <em>Stable Growth</em>, <em>Commodity Expansion</em>, <em>USD Tightening</em>, <em>Sovereign Stress</em>, and <em>Systemic Crisis</em>. Outputs the current regime probability vector plus 1, 5, and 21-day forward transition probabilities so the desk sees regime shifts as they form, not after.
+                <em class="callout">Anticipates structural regime transitions before they price in.</em>
+              </div>
+            </details>
+            <details class="layer-item">
+              <summary class="layer-summary">
+                <span class="l-num">— 05</span>
+                <span>
+                  <span class="l-title">Adaptive Continental Risk Score</span>
+                  <span class="l-q">What is the unified African risk indicator?</span>
+                </span>
+                <span class="l-toggle">+</span>
+              </summary>
+              <div class="layer-body">
+                <strong>The African Risk Score — a single 0–100 systemic risk indicator.</strong> Aggregates standardised inputs from layers 00–04: portfolio volatility, systemic correlation concentration (PCA eigenvalue dominance), USD liquidity pressure, commodity-shock z-scores, sovereign spread spikes, and the active regime’s risk premium. Re-weighted dynamically by regime, so the same raw conditions read differently in Stable Growth versus Systemic Crisis — the way a desk would actually interpret them.
+                <em class="callout">Complex structural signals collapsed into one interpretable continental risk metric — with full revision history.</em>
+              </div>
+            </details>
+            <details class="layer-item">
+              <summary class="layer-summary">
+                <span class="l-num">— 06</span>
+                <span>
+                  <span class="l-title">Multi-Crisis Stress Testing</span>
+                  <span class="l-q">How does the book react to past and hypothetical shocks?</span>
+                </span>
+                <span class="l-toggle">+</span>
+              </summary>
+              <div class="layer-body">
+                <strong>Multi-scenario stress testing across the full crisis catalogue.</strong> Two scenario engines run side by side. <em>Market-driven scenarios</em> simulate parametric shocks — interest-rate moves, currency depreciation, commodity price collapses, equity drawdowns, sovereign-spread blowouts — individually or jointly, with user-specified magnitudes. <em>Historical scenarios</em> replay every major crisis in the modern record (2008 GFC, 2013 taper tantrum, 2014 oil shock, 2020 COVID drawdown, 2022 inflation shock, EM-specific defaults) directly onto the live book. For each scenario the engine reports VaR, CVaR, maximum drawdown, projected portfolio return, factor-level loss attribution, and recommended adjustments — rebalance, sector reduction, or diversification action.
+                <em class="callout">Stress-tested against history — not just hypothetical macro shocks.</em>
+              </div>
+            </details>
+            <details class="layer-item">
+              <summary class="layer-summary">
+                <span class="l-num">— 07</span>
+                <span>
+                  <span class="l-title">AI Portfolio Intelligence Layer</span>
+                  <span class="l-q">What should we do next, and why?</span>
+                </span>
+                <span class="l-toggle">+</span>
+              </summary>
+              <div class="layer-body">
+                <strong>The narrative layer — a domain-tuned LLM that turns numbers into briefings.</strong> Synthesises outputs from layers 00–06 with the live news flow and global macro state to produce <em>daily and weekly portfolio reports</em>: regime probability commentary, diversification health assessment, contagion diagnostics, factor-attributed loss breakdown, and prescriptive posture (rebalance, hedge, hold, increase). Every claim is traceable back to the quantitative output that produced it.
+                <em class="callout">Understand why risk is rising — not just the number.</em>
+              </div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Coverage -->
+    <section class="coverage" id="coverage">
+      <div class="wrap section">
+        <div class="section-head reveal">
+          <div>
+            <span class="eyebrow">Coverage</span>
+            <h2 style="margin-top: 14px;">African markets. 340 corporate issuers. One revision history.</h2>
+          </div>
+          <p class="lede">Continuous portfolio risk monitoring across African capital markets. We license institutional-grade datasets — Bloomberg, JSE, NGX, EGX, and BRVM feeds — reconcile them daily, and turn them into auditable scores, factor attributions, and LLM-generated briefings. Live on the CSE today; full continental coverage in deployment.</p>
+        </div>
+        <div class="coverage-grid reveal">
+          <div class="coverage-map">
+            <svg viewBox="0 0 380 420" aria-label="Risk heat map of African markets">
+              <!-- Stylized continent silhouette -->
+              <path d="M180 30 C 220 32, 250 50, 270 80 C 290 105, 295 135, 300 165 C 310 200, 320 235, 315 275 C 310 315, 285 345, 255 365 C 225 385, 195 395, 175 395 C 160 395, 145 380, 135 360 C 122 340, 115 315, 110 290 C 100 260, 85 235, 75 205 C 65 175, 60 145, 70 115 C 82 85, 105 60, 135 45 C 155 35, 170 30, 180 30 Z"
+                    fill="#F4F7FB" stroke="#C9C5BA" stroke-width="1"/>
+              <!-- horizon line -->
+              <line x1="40" y1="220" x2="340" y2="220" stroke="#E5E2DA" stroke-width="0.5" stroke-dasharray="2 4"/>
+              <!-- Country dots with labels -->
+              <g font-family="Geist Mono, monospace" font-size="9" fill="#5A6478">
+                <circle cx="195" cy="80" r="6" fill="#C2901A"/><text x="205" y="83">EGY</text>
+                <circle cx="155" cy="100" r="5" fill="#2D7A4F"/><text x="120" y="103" text-anchor="end">MAR</text>
+                <circle cx="180" cy="115" r="5" fill="#C2901A"/><text x="190" y="118">DZA</text>
+                <circle cx="140" cy="180" r="6" fill="#B83838"/><text x="105" y="183" text-anchor="end">NGA</text>
+                <circle cx="170" cy="200" r="4" fill="#2D7A4F"/><text x="180" y="203">CMR</text>
+                <circle cx="225" cy="200" r="5" fill="#C2901A"/><text x="235" y="203">ETH</text>
+                <circle cx="160" cy="230" r="4" fill="#7A1F1F"/><text x="125" y="233" text-anchor="end">GHA</text>
+                <circle cx="240" cy="240" r="6" fill="#C2901A"/><text x="250" y="243">KEN</text>
+                <circle cx="225" cy="270" r="4" fill="#2D7A4F"/><text x="235" y="273">TZA</text>
+                <circle cx="195" cy="290" r="4" fill="#B83838"/><text x="205" y="293">ZMB</text>
+                <circle cx="180" cy="320" r="5" fill="#2D7A4F"/><text x="145" y="323" text-anchor="end">BWA</text>
+                <circle cx="210" cy="345" r="7" fill="#2D7A4F"/><text x="220" y="348">ZAF</text>
+              </g>
+              <!-- Branding glyph -->
+              <g opacity="0.4">
+                <text x="40" y="60" font-family="Geist Mono, monospace" font-size="9" fill="#8B93A3" letter-spacing="0.1em">AFRISK · LIVE</text>
+                <text x="40" y="395" font-family="Geist Mono, monospace" font-size="8" fill="#8B93A3">14:32 GMT · 47 markets</text>
+              </g>
+            </svg>
+            <div class="map-foot">
+              <span class="legend-low">Low</span>
+              <span class="legend-mod">Moderate</span>
+              <span class="legend-high">Elevated</span>
+              <span class="legend-crit">Critical</span>
+            </div>
+          </div>
+          <div>
+            <div class="coverage-list">
+              <div class="coverage-row head">
+                <span>ISO</span><span>Market</span><span style="text-align:right;">Score</span><span style="text-align:right;">30d</span><span style="text-align:center;">Tier</span>
+              </div>
+              <div class="coverage-row">
+                <span class="iso">NGA</span><span class="country">Nigeria</span><span class="score">71.4</span><span class="change neg">−1.8</span><span class="pill high">High</span>
+              </div>
+              <div class="coverage-row">
+                <span class="iso">KEN</span><span class="country">Kenya</span><span class="score">58.2</span><span class="change pos">+0.6</span><span class="pill mod">Mod</span>
+              </div>
+              <div class="coverage-row">
+                <span class="iso">ZAF</span><span class="country">South Africa</span><span class="score">42.7</span><span class="change pos">+1.1</span><span class="pill low">Low</span>
+              </div>
+              <div class="coverage-row">
+                <span class="iso">EGY</span><span class="country">Egypt</span><span class="score">62.9</span><span class="change neg">−0.4</span><span class="pill mod">Mod</span>
+              </div>
+              <div class="coverage-row">
+                <span class="iso">MAR</span><span class="country">Morocco</span><span class="score">39.5</span><span class="change pos">+0.2</span><span class="pill low">Low</span>
+              </div>
+              <div class="coverage-row">
+                <span class="iso">GHA</span><span class="country">Ghana</span><span class="score">78.8</span><span class="change neg">−2.4</span><span class="pill crit">Crit</span>
+              </div>
+              <div class="coverage-row">
+                <span class="iso">ZMB</span><span class="country">Zambia</span><span class="score">74.1</span><span class="change neg">−1.2</span><span class="pill high">High</span>
+              </div>
+              <div class="coverage-row">
+                <span class="iso">ETH</span><span class="country">Ethiopia</span><span class="score">66.4</span><span class="change neg">−0.7</span><span class="pill mod">Mod</span>
+              </div>
+              <div class="coverage-row">
+                <span class="iso">CIV</span><span class="country">Côte d'Ivoire</span><span class="score">48.0</span><span class="change pos">+1.4</span><span class="pill low">Low</span>
+              </div>
+            </div>
+            <div style="margin-top: 18px; display:flex; justify-content: space-between; align-items: center; font-family: var(--font-mono); font-size: 11px; color: var(--ink-3); letter-spacing: 0.06em;">
+              <span>Showing 9 markets</span>
+              <a href="#cta" style="color: var(--signal-600); border-bottom: 1px solid var(--signal-500); padding-bottom: 1px;">View full register →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why -->
+    <section class="why">
+      <div class="wrap why-inner reveal">
+        <span class="eyebrow">Why AFRISK</span>
+        <h2>Global models miss what makes African markets different. We built ours around them.</h2>
+        <div class="why-grid">
+          <div class="why-card">
+            <div class="num">— 01</div>
+            <h3>Built for African markets</h3>
+            <p>Live today on the Casablanca Stock Exchange (CSE), with JSE, NGX, EGX, and BRVM in deployment. Models trained on local return distributions, FX-control regimes, and contagion patterns that S&amp;P 500 or DAX-derived frameworks smooth away.</p>
+          </div>
+          <div class="why-card">
+            <div class="num">— 02</div>
+            <h3>Probabilistic, not point</h3>
+            <p>Every regime forecast carries 1, 5, and 21-day transition probabilities — with confidence intervals. We never give you a number without telling you how much to trust it.</p>
+          </div>
+          <div class="why-card">
+            <div class="num">— 03</div>
+            <h3>LLM-generated insight</h3>
+            <p>An integrated, domain-tuned LLM produces daily and weekly portfolio briefings calibrated to live data, regime state, and global news flow — turning quantitative output into language a portfolio committee can act on.</p>
+          </div>
+          <div class="why-card">
+            <div class="num">— 04</div>
+            <h3>Auditable revisions</h3>
+            <p>Every score has a full revision history. Every methodology change is timestamped and documented. Built for the regulatory and committee scrutiny our subscribers face.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Platform / Screenshots -->
+    <section class="platform">
+      <div class="wrap section reveal">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Platform</span>
+            <h2 style="margin-top: 14px;">A workspace, not a dashboard.</h2>
+          </div>
+          <p class="lede">Three integrated surfaces: factor monitor, intelligence briefings, and quantitative snapshot. All keyed to the same composite score, all exportable to your existing risk and PMS infrastructure.</p>
+        </div>
+        <div class="platform-tabs" role="tablist">
+          <button class="platform-tab active" data-target="screen-factor"><span class="pt-num">01</span>African Factor Model</button>
+          <button class="platform-tab" data-target="screen-intel"><span class="pt-num">02</span>Intelligence Report</button>
+          <button class="platform-tab" data-target="screen-quant"><span class="pt-num">03</span>Quantitative Snapshot</button>
+        </div>
+        <div class="platform-frame">
+          <div class="pf-bar">
+            <span class="pf-dot"></span><span class="pf-dot"></span><span class="pf-dot"></span>
+            <span class="pf-title">app.afrisk.ai · risk intelligence engine</span>
+          </div>
+          <div class="platform-screen active" id="screen-factor">
+            <img src="assets/screens/factor-model.jpeg" alt="African Factor Model dashboard" />
+          </div>
+          <div class="platform-screen" id="screen-intel">
+            <img src="assets/screens/intelligence-report.jpeg" alt="AFRISK intelligence report view" />
+          </div>
+          <div class="platform-screen" id="screen-quant">
+            <img src="assets/screens/quantitative.jpeg" alt="Quantitative snapshot and chat" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How it works -->
+    <section class="section" id="how">
+      <div class="wrap reveal">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Workflow</span>
+            <h2 style="margin-top: 14px;">From upload to decision in under thirty seconds.</h2>
+          </div>
+          <p class="lede">Connect once via Bloomberg API, broker integration (IBKR), or CSV upload — and the 8-layer engine returns a regime-adjusted composite, factor decomposition, and an LLM-generated briefing in under thirty seconds.</p>
+        </div>
+        <div class="how-grid">
+          <article class="how-step">
+            <div class="step-num">— 01 · Connect</div>
+            <h3>Connect your portfolio</h3>
+            <p>Three integration paths: <strong>Bloomberg API</strong> (BLP / B-Pipe / Server API), <strong>broker integration</strong> via IBKR and other major brokers, or <strong>CSV upload</strong> for manual portfolios. Five minutes to wire equities, sovereign debt, FX, and commodities. Reconciled against our coverage register on ingest.</p>
+          </article>
+          <article class="how-step">
+            <div class="step-num">— 02 · Compute</div>
+            <h3>Run the engine</h3>
+            <p>The InteliRisk pipeline processes volatility, correlations, factor loadings, regime probabilities, and contagion paths in under thirty seconds.</p>
+          </article>
+          <article class="how-step">
+            <div class="step-num">— 03 · Act</div>
+            <h3>Decide with conviction</h3>
+            <p>Composite score, recommended posture, and a narrative briefing land in your inbox, your committee deck, or your downstream system via webhook.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sandbox removed per spec -->
+    <section class="sandbox" id="sandbox" hidden>
+      <div class="wrap section reveal">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Live sandbox</span>
+            <h2 style="margin-top: 14px;">Move three dials. Watch the engine respond.</h2>
+          </div>
+          <p class="lede">A reduced-form public version of the engine. Adjust commodity, sovereign, and FX stress — composite score, regime, VaR, and the 24-month projection re-compute against a representative pan-African portfolio.</p>
+        </div>
+        <div class="sandbox-grid">
+          <div class="sandbox-panel">
+            <div class="sandbox-panel-head">
+              <span>Stress inputs</span>
+              <span class="live-tag">Live</span>
+            </div>
+            <div class="slider-block">
+              <label>
+                <div class="slider-row">
+                  <span class="slider-name">Commodity shock</span>
+                  <span class="slider-val"><span id="v-commodity">57</span> · z+0.57</span>
+                </div>
+                <input id="sim-commodity" type="range" min="0" max="100" value="57" />
+              </label>
+              <label>
+                <div class="slider-row">
+                  <span class="slider-name">Sovereign stress</span>
+                  <span class="slider-val"><span id="v-sovereign">34</span> · z+0.34</span>
+                </div>
+                <input id="sim-sovereign" type="range" min="0" max="100" value="34" />
+              </label>
+              <label>
+                <div class="slider-row">
+                  <span class="slider-name">FX liquidity pressure</span>
+                  <span class="slider-val"><span id="v-fx">37</span> · z+0.37</span>
+                </div>
+                <input id="sim-fx" type="range" min="0" max="100" value="37" />
+              </label>
+            </div>
+          </div>
+          <div class="sandbox-panel">
+            <div class="sandbox-panel-head">
+              <span>Engine output</span>
+              <span style="font-family: var(--font-mono); font-size:10px; color: var(--ink-4);">Sample portfolio · USD 2.4 bn AUM</span>
+            </div>
+            <div class="sandbox-output">
+              <div class="out-top">
+                <div class="gauge" id="sim-gauge" style="--val:67;">
+                  <div class="gauge-label">
+                    <div class="gauge-num" id="sim-score">67</div>
+                    <div class="gauge-of">/ 100</div>
+                  </div>
+                </div>
+                <div class="regime-line">
+                  <span class="rk">Regime</span>
+                  <span class="rv" id="sim-regime">USD Tightening</span>
+                  <span class="rposture posture-cautious" id="sim-posture">● Posture · Cautious</span>
+                </div>
+              </div>
+              <div class="metrics-row">
+                <div class="m"><div class="k">VaR 5%</div><div class="v" id="sim-var">−2.11%</div></div>
+                <div class="m"><div class="k">CVaR 5%</div><div class="v" id="sim-cvar">−2.74%</div></div>
+                <div class="m"><div class="k">Drawdown</div><div class="v" id="sim-dd">−50.1%</div></div>
+              </div>
+              <canvas id="sim-chart" width="600" height="140" aria-label="Simulated risk projection"></canvas>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="section" id="pricing">
+      <div class="wrap reveal">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Pricing</span>
+            <h2 style="margin-top: 14px;">One institutional plan. No tier games.</h2>
+          </div>
+          <p class="lede">A flat institutional licence covers your full desk — risk team, portfolio managers, and downstream integrations. Annual commitment, monthly invoicing.</p>
+        </div>
+        <div class="pricing-card">
+          <div class="pricing-left">
+            <div>
+              <span class="eyebrow">Institutional · Single tier</span>
+              <h3 class="tier">AFRISK Institutional</h3>
+              <p class="tier-desc">For asset managers, banks, pension funds, and trading desks operating in African markets. Full platform, full coverage, full team.</p>
+            </div>
+            <div>
+              <div class="price">
+                <span class="price-num">1,500</span>
+                <span class="price-unit">DH / month</span>
+              </div>
+              <div class="price-foot">≈ USD 1,490 · billed annually</div>
+            </div>
+          </div>
+          <div class="pricing-right">
+            <div class="feature-col">
+              <h4>Risk Engine</h4>
+              <ul>
+                <li>Full 8-layer InteliRisk pipeline</li>
+                <li>Daily risk dashboard &amp; alerts</li>
+                <li>Regime &amp; contagion analytics</li>
+                <li>African Factor Model signals</li>
+              </ul>
+            </div>
+            <div class="feature-col">
+              <h4>Intelligence</h4>
+              <ul>
+                <li>Daily &amp; weekly briefings</li>
+                <li>Stress-test scenarios on your book</li>
+                <li>Contagion path visualisation</li>
+                <li>Explainable risk drivers</li>
+              </ul>
+            </div>
+            <div class="feature-col">
+              <h4>Integration</h4>
+              <ul>
+                <li>REST API &amp; webhooks</li>
+                <li>Bloomberg / IBKR / CSV feeds</li>
+                <li>Custom data pipelines</li>
+                <li>SLA &amp; dedicated analyst</li>
+              </ul>
+            </div>
+            <div class="feature-col">
+              <h4>Coverage</h4>
+              <ul>
+                <li>African continental coverage</li>
+                <li>15-minute refresh cadence</li>
+                <li>Full revision history</li>
+                <li>Bespoke coverage requests</li>
+              </ul>
+            </div>
+            <div class="pricing-cta-row" style="grid-column: 1 / -1;">
+              <span class="pcta-note">Pilot at no charge for the first 30 days. Full data access. Cancel any time before invoice.</span>
+              <a class="btn btn-accent btn-arrow" href="#cta">Start pilot</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq" style="background: var(--paper-alt); border-block: 1px solid var(--border);">
+      <div class="wrap reveal">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Frequently asked</span>
+            <h2 style="margin-top: 14px;">Questions desks ask before signing.</h2>
+          </div>
+          <p class="lede">Methodology, data licensing, integration, and deployment — answered with the same plain English we use in our research notes.</p>
+        </div>
+        <div class="faq-list">
+          <article class="faq-item open">
+            <button class="faq-question" type="button">How quickly can we onboard a portfolio?<span class="faq-toggle">+</span></button>
+            <div class="faq-answer"><p>CSV or API connection takes about five minutes. The engine returns the full 8-layer composite in under thirty seconds. A live dashboard, with custom weights applied, is typically deployed within an hour.</p></div>
+          </article>
+          <article class="faq-item">
+            <button class="faq-question" type="button">What data sources do you license?<span class="faq-toggle">+</span></button>
+            <div class="faq-answer"><p>Bloomberg, IBKR, JSE, NGX, EGX, and BRVM directly, plus reconciled feeds for sovereign spreads, USD basis, and commodity prices. CSV uploads are accepted as a fallback. All sources are reconciled daily; revision history is preserved.</p></div>
+          </article>
+          <article class="faq-item">
+            <button class="faq-question" type="button">Can AFRISK integrate into our existing risk system?<span class="faq-toggle">+</span></button>
+            <div class="faq-answer"><p>Yes. REST API and webhooks support real-time alerts. Existing customers run AFRISK alongside RiskMetrics, Calypso, and Murex; integration patterns are documented and supported by a dedicated engineer.</p></div>
+          </article>
+          <article class="faq-item">
+            <button class="faq-question" type="button">Is this African-market-specific, or can we use it globally?<span class="faq-toggle">+</span></button>
+            <div class="faq-answer"><p>The engine works on any equity or fixed-income portfolio. Layers 1, 2, 4, 5, and 7 are general-purpose. Layer 3 — the African Factor Model — captures contagion patterns specific to the continent and is what most subscribers came for.</p></div>
+          </article>
+          <article class="faq-item">
+            <button class="faq-question" type="button">Who is the platform built for?</button>
+            <div class="faq-answer"><p>Institutional investors operating in or allocating to African markets. Asset managers, banks, pension funds, DFIs, and trading desks running mandates on JSE, NGX, EGX, BRVM, or pan-African composites.</p></div>
+          </article>
+          <article class="faq-item">
+            <button class="faq-question" type="button">How is the methodology audited?<span class="faq-toggle">+</span></button>
+            <div class="faq-answer"><p>Every model release ships with an internal validation note and an external methodology paper. Composite scores carry a revision history accessible through the API and the platform UI. Annual third-party audits are available to enterprise subscribers.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact" id="cta">
+      <div class="wrap section reveal">
+        <div class="contact-grid">
+          <div class="contact-left">
+            <span class="eyebrow">Contact</span>
+            <h2>See your real risk surface — not a sample.</h2>
+            <p class="lede">Book a tailored walk-through against your actual book. We will run the 8-layer engine on your exposures and share the briefing within forty-eight hours, under NDA.</p>
+            <div class="contact-cards">
+              <a class="contact-card" href="mailto:afriskintelligence@gmail.com">
+                <span class="contact-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="1"/><path d="m21 7-9 6-9-6"/></svg>
+                </span>
+                <div>
+                  <div class="ck">Email</div>
+                  <div class="cv">afriskintelligence@gmail.com</div>
+                </div>
+                <span class="arrow">→</span>
+              </a>
+              <a class="contact-card" href="tel:+212543851187">
+                <span class="contact-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
+                </span>
+                <div>
+                  <div class="ck">Direct line</div>
+                  <div class="cv">+212 543 851 187</div>
+                </div>
+                <span class="arrow">→</span>
+              </a>
+              <a class="contact-card" href="#">
+                <span class="contact-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                </span>
+                <div>
+                  <div class="ck">Office</div>
+                  <div class="cv">Casablanca · Morocco</div>
+                </div>
+                <span class="arrow">→</span>
+              </a>
+            </div>
+          </div>
+          <form class="contact-form" id="contact-form" onsubmit="return false;">
+            <div class="form-row">
+              <div class="field">
+                <label for="cf-name">Full name</label>
+                <input type="text" id="cf-name" name="name" required autocomplete="name" />
+              </div>
+              <div class="field">
+                <label for="cf-email">Email</label>
+                <input type="email" id="cf-email" name="email" required autocomplete="email" />
+              </div>
+              <div class="field">
+                <label for="cf-role">Role</label>
+                <select id="cf-role" name="role">
+                  <option>Trader</option>
+                  <option>Asset manager</option>
+                  <option>Portfolio manager</option>
+                  <option>Quantitative analyst</option>
+                  <option>Risk officer</option>
+                  <option>Treasury</option>
+                  <option>Research analyst</option>
+                  <option>Sovereign / institutional investor</option>
+                  <option>Investment banker</option>
+                  <option>Hedge fund manager</option>
+                  <option>Other</option>
+                </select>
+              </div>
+            </div>
+            <div class="field">
+              <label for="cf-msg">Tell us about your mandate</label>
+              <textarea id="cf-msg" name="message" required></textarea>
+            </div>
+            <div class="submit-row">
+              <small>By submitting, you agree to AFRISK's research handling policy. We will not share your portfolio details with third parties.</small>
+              <button type="submit" class="btn btn-accent btn-arrow">Submit</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="wrap footer-top">
+      <div>
+        <a class="brand" href="#top">
+          <img class="brand-mark" src="assets/logos/mark.svg" alt="" />
+          <span class="brand-word">AFRISK</span>
+        </a>
+        <p class="foot-blurb">African Risk Intelligence Platform. Continuous portfolio risk monitoring across African capital markets, refreshed every 15 minutes.</p>
+      </div>
+      <div>
+        <h4>Platform</h4>
+        <ul>
+          <li><a href="#engine">Methodology</a></li>
+          <li><a href="#coverage">Coverage</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Research</h4>
+        <ul>
+          <li><a href="#">Briefings</a></li>
+          <li><a href="#">Quarterly outlook</a></li>
+          <li><a href="#">Methodology papers</a></li>
+          <li><a href="#">Open data</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Press</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#cta">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <div>© 2026 AFRISK · Data licensed under AFRISK Subscription Agreement</div>
+      <div>v 4.2.1 · All systems operational · Casablanca</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
